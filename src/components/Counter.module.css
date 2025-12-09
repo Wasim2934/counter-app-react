@@ -1,0 +1,35 @@
+ .container {
+     text-align: center;
+     margin-top: 100px;
+     font-family: Arial;
+ }
+
+ .heading {
+     font-size: 32px
+ }
+
+ .counter {
+     font-size: 48px;
+     margin: 20px 0
+ }
+
+ .buttonBox {
+     display: flex;
+     justify-content: center;
+     gap: 20px;
+ }
+
+ .btn {
+     padding: 12px 20px;
+     font-size: 20px;
+     cursor: pointer;
+ }
+
+ .resetBtn {
+     padding: 12px 20px;
+     font-size: 20px;
+     cursor: pointer;
+     background-color: red;
+     color: white;
+     border: none;
+ }
